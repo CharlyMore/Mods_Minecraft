@@ -39,6 +39,7 @@ mobs1 = [
     ("minecraft:zombified_piglin", "Spawner de Piglin zombificado"),
 ]
 
+
 mobs2 = [
     ("minecraft:allay", "Spawner de Allay"),
     ("minecraft:armadillo", "Spawner de Armadillo"),
@@ -110,6 +111,9 @@ while True:
         print("******************************")
         print("\n")
 
+
+        # Mods Hostiles
+
         if Opc == "1":
 
             recipes1 = [
@@ -126,6 +130,8 @@ while True:
             
             print(cmd1)
             print("\n")
+
+        # Mods Pasivos
 
         elif Opc == "2":
             recipes2 = [
